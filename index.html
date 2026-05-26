@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="controlar.png" type="image/x-icon">
+</head>
+
+<body>
+    <img class="logo" src="charizard.png" alt="Logo charizard">
+    <div class="todo-container">
+        <div class="todo-header">
+            <h2>To-Do List</h2>
+        </div>
+
+        <div class="todo-body">
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="Añadir nueva tarea...">
+                <button id="add-btn">Agregar</button>
+            </div>
+
+            <table class="todo-table">
+                <thead>
+                    <tr>
+                        <th style="width: 10%;"></th>
+                        <th style="width: 60%; text-align: left;">Ocupaciones</th>
+                        <th style="width: 40%; text-align: right;">Interacciones</th>
+                    </tr>
+                </thead>
+                <tbody id="task-list">
+
+                </tbody>
+            </table>
+
+            <div class="todo-footer">
+                <div class="stats">
+                    <span>Por hacer: <strong id="pending-count">0</strong></span>
+                    <span>Realizadas: <strong id="completed-count">0</strong></span>
+                </div>
+                <div class="total">
+                    <span>Equivalente: <strong id="total-count">0</strong></span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

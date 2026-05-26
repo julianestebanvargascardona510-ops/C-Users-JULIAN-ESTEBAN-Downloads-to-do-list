@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #31395a;
+    color: #fefefe;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    max-width: 150px;
+    margin-bottom: 70px;
+    border: #31395a solid 4px;
+}
+
+.todo-container {
+    background-color: #2d2d2d;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.todo-header {
+    background-color: #dca079;
+    padding: 20px;
+    text-align: center;
+}
+
+.todo-header h2 {
+    font-size: 1.8rem;
+}
+
+.todo-body {
+    padding: 20px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex: 1;
+    background-color: #3d3d3d;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 10px;
+    color: #fff;
+}
+
+#task-input:focus {
+    outline: none;
+    border-color: #ff6600;
+}
+
+#add-btn {
+    background-color: #dca079;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#add-btn:hover {
+    background-color: #dca079;
+}
+
+.todo-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.todo-table th {
+    color: #dca079;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3d3d3d;
+}
+
+#task-list tr {
+    border-bottom: 1px solid #3d3d3d;
+}
+
+#task-list td {
+    padding: 12px 5px;
+}
+
+.task-completed {
+    text-decoration: line-through;
+    color: #888888;
+}
+
+.todo-footer {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+    border-top: 1px solid #3d3d3d;
+    font-size: 0.9rem;
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+}
+
+strong {
+    background-color: #444;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+#pending-count {
+    background-color: #dca079;
+}
+
+#completed-count {
+    background-color: #15f7ef;
+}
+
+#total-count {
+    background-color: #50adea;
+}
+
+@media (max-width: 480px) {
+    .input-group {
+        flex-direction: column;
+    }
+    #add-btn {
+        padding: 10px;
+    }
+    .todo-footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    .stats {
+        justify-content: center;
+    }
+}
